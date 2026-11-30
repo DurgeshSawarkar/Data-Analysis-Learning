@@ -24,3 +24,29 @@ input funtion "input()"
 
 it will take input as string by default, if we need it in any other data type we need to convet that 
 eg -- int(input())
+
+so if we need other data types we need to do type casttiing
+
+int(input())
+eg -- a = int(input("enter a number"))
+
+## Input() with indexing 
+(to hide and show the content of our choise )
+
+eg- Adr_number = input("Enter a aadhar number ")[8:]
+    print(Adr_number)
+output --> it will print only last 4 digit of aadhar number
+
+similary we can do multiple thing with indexing [0]--> D , [2:4]---> rg , [0:5] --> Durge
+
+
+#########################################
+input with eval 
+we use it to perform an expretion taken from input.
+
+a = eval(input("enter a expretion "))
+print(a)
+
+output --> 
+enter a expertion >> 8+3+2
+13
