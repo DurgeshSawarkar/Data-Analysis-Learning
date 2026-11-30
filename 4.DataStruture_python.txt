@@ -1,0 +1,26 @@
+# Data Structure is a collection of data types 
+=============================================
+Python Data Struture :-
+
+List 
+Tupel 
+Set
+Dictiory
+Range 
+============================================
+a = 5 (Data type)
+b = [1,2,3,4,5] (Data struture)
+c = (matrix)
+D = (table)
+======================
+scler = [3]
+vector---> vector is a collection of scler 
+       vertical vector->
+       horizontal vector --> [2,3]
+ matrix ----> collection of horizontal and vertical vectors 
+
+tensot --> collection of matrix
+table is a collection of rows and columes 
+
+=======================================================================================
+##
