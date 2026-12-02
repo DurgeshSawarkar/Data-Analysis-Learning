@@ -31,4 +31,10 @@ c= [4,434,[3,5,6],0,4] -----> nested list
 c.count(4) ------> to count the repitaion of element in the list 
 c.clear() ----> to clear the list 
 indexing is allowd in list 
-c.
+c.extend(b)
+print(c)
+c.index --------> to find a index
+c.[:3]
+c = [3,44,2,32,3,"welcome"]
+c[3]
+print([5][4]])
