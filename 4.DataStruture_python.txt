@@ -37,4 +37,4 @@ c.index --------> to find a index
 c.[:3]
 c = [3,44,2,32,3,"welcome"]
 c[3]
-print([5][4]])
+print([5][4]]) -----> index indexing
