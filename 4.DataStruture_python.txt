@@ -1,6 +1,6 @@
 # Data Structure is a collection of data types 
 =============================================
-Python Data Struture :-
+Python Data Structure:-
 
 List 
 Tupel 
@@ -9,31 +9,31 @@ Dictiory
 Range 
 ============================================
 a = 5 (Data type)
-b = [1,2,3,4,5] (Data struture)
+b = [1,2,3,4,5] (Data structure)
 c = (matrix)
 D = (table)
 ======================
-scler = [3]
-vector---> vector is a collection of scler 
+scalar = [3]
+vector---> vector is a collection ofscalarsr 
        vertical vector->
        horizontal vector --> [2,3]
  matrix ----> collection of horizontal and vertical vectors 
 
 tensot --> collection of matrix
-table is a collection of rows and columes 
+table is a collection of rows and columns 
 
 =======================================================================================
 ## List []
 a = [] ---> empty list 
-a.append(3)  -----> apppend elment in the list, this funtions allows only one elment  
-b = a.copy ------> to copy a list in another variable 
+a.append(3)  -----> append element in the list; this function allows only one element  
+b = a.copy ------> to copy a listinton another variable 
 c= [4,434,[3,5,6],0,4] -----> nested list 
-c.count(4) ------> to count the repitaion of element in the list 
+c.count(4) ------> to count the repetition ofan  element in the list 
 c.clear() ----> to clear the list 
-indexing is allowd in list 
+indexing is allowed inlistst 
 c.extend(b)
 print(c)
-c.index --------> to find a index
+c.index --------> to finan a index
 c.[:3]
 c = [3,44,2,32,3,"welcome"]
 c[3]
@@ -41,3 +41,37 @@ print([5][4]]) -----> index indexing
 
 pop()---> to pop element 
 insert()  ----> to insert element 
+
+
+###########################################
+Tuple 
+
+tuple ()-----------> empty tuple 
+in this there is only two funtions in bilud 
+mutiple data types are allowd 
+unmutable 
+##################################################
+Set and Dict 
+{} -----------> empty dict 
+{2,243,43,234,} --------> set 
+set gives same output in order if set is of same datatype 
+add(4) ----> add element in set randomly 
+indexing and slicing is not allowd in set and dict 
+we can use pop() but it will remove randomly 
+
+#############################
+set 
+oprations
+
+1.  a.union(b) or a | b | c
+2.  a.intersetion(b)  or  a & b
+3.  a.diffrence(b)  or a-b 
+4.  a.symmetric-difference(b)   a^b
+5.  frozenset
+5.  superset()
+6.  subset()
+7.  disjoint()
+#####################################
+dictionaly 
+a = {key : value}
+all oprations in this are key base 
