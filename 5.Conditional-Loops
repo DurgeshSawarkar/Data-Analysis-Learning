@@ -1,0 +1,8 @@
+Range() --------> range(0,5)  ----> output 0 1 2 3 4
+list(range(start,stop,step))
+
+####################################
+Loops
+
+while 
+for
