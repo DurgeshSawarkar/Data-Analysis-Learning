@@ -25,7 +25,7 @@ print(arr)                           -------> it will give random integer 10/10 
                  (from,to ,(10 by 10))
 
 
-#####################
+##################################
 slising indexing 
 
                  
