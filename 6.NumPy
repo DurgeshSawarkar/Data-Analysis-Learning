@@ -27,5 +27,26 @@ print(arr)                           -------> it will give random integer 10/10 
 
 ##################################
 slising indexing 
+arr[2:10]  --> to print specific colume form matrix  (second row 10th  colume )
+arr[1,2] --> to print sp[ecific element in matrix 
+arr[2:5 , 2:5] ---> to print specifc matrix (1st for the row , second for the columes)
 
+
+#########################################################
+masting / filtering in num py
+
+arr>5 ----> output is in true/ flase
+#reshape array 
+arr.reshape(10,2) ----------> it will turn array into this given matrix 
+
+###############################################################################
+# indintical matrix 
+ f = np.eye(4)
+print(f)
+
+=================================================================================================================================================
+########################## Importent funtions of NumPy ##################################
+
+1. Array creation funtions
+ -- np.arange() ---------------> 
                  
