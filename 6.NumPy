@@ -48,5 +48,34 @@ print(f)
 ########################## Importent funtions of NumPy ##################################
 
 1. Array creation funtions
- -- np.arange() ---------------> 
-                 
+ np.arange() ---------------> 
+ np.zeros() ---------------->
+ np.ones() ----------------->
+ np.eyes() ----------------> 
+
+2. Array Manipulation funtion
+ np.hstack() ------------>
+ np.vstack() ------------>
+ np.ravel() ------------->
+ np.transpose() --------->
+ np.reshape() ----------->
+
+3. Maths Oprations in NumPy
+  np.add() ------->
+  np.power() ------>
+  np.sqrt() ------->
+  np.dot() -------->
+
+4. Statasics in NumPy
+  np.var() ------>
+  np.mean() ------>
+  np.std() ------->
+  np.min() -------->
+  np.max() -------->
+
+5. Linner Algebra 
+  np.array() --------->
+
+6. Random Sampling funtion 
+   np.random.rand() --------->
+   np.random.seed() --------->
