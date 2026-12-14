@@ -79,3 +79,5 @@ print(f)
 6. Random Sampling funtion 
    np.random.rand() --------->
    np.random.seed() --------->
+
+  
