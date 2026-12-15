@@ -79,5 +79,31 @@ print(f)
 6. Random Sampling funtion 
    np.random.rand() --------->
    np.random.seed() --------->
+   
+
+7. Mathematical functions
+   add(g,2) -----------> add 2 in each elment  into the g array
+   power(g,2)----------> squer of  each elment  in the g array
+   sqrt(g)------------> squear root of each element
+  dot product -------> multipication of matrixs 
+scaler mani[pulation 
+
+8. Standard deviation 
+   mean() -----> to get mean of the array
+   var() --------> to get variance of the array
+
+9. Standard Deviation 
+   std()-------> for standed deviation 
+   min() ------> to find minimum
+   max() ------> to find maximum 
+
+10.linear algebra funtion 
+  array()
+
+11. Boolean & Logical funtions
+    all() ----> to check all elements are true
+
+
 
   
+
