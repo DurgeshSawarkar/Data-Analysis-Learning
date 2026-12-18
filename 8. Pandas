@@ -1,0 +1,35 @@
+# Rows ---> Records
+# Columns ---> Attributes, Features, variables 
+# Excel Sheet --> Dataset
+# raw data ---> missing values, mistakes, and unclear data
+# clean data --> got after cleaning
+# need to learn data cleaning 
+
+
+import pandas as pd 
+pd.__version__
+df = pd.read_excel(f'')         ---> to read the excel file
+df.shape()
+df.isnull()
+df.isnull().sum()
+ddf.head()
+df.tail()
+df.columns()
+df.info()
+
+
+#Slicing in pandas
+ df.[10:21]  -----> show rows froom 10 to 20
+ df.[10:120:10]
+ df.[::-1]
+ df['colume_name ', 'second_colume_name']
+
+ #describe() ---> descriptive statistics
+ * datasets can have 2 attributes 
+     Numrical
+     Catogorical
+
+df.describe()----> Numarical data
+df.cat.describe() --> catogorical data
+
+     
