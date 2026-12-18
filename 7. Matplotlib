@@ -1,0 +1,8 @@
+Study 
+   plot 
+   legend
+   xtricks
+   show
+   x- lable, y- lable
+   bbox_to_anchor -- ti will keep box outside of the graph  
+   this is not for big data graph go for BI 
