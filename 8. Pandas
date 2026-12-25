@@ -32,4 +32,7 @@ df.info()
 df.describe()----> Numarical data
 df.cat.describe() --> catogorical data
 
+
+
+
      
